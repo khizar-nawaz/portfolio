@@ -1,0 +1,625 @@
+Create a **production-ready developer portfolio website**.
+
+The website must look **premium and professional**, similar to high-end developer portfolios.
+
+Tech stack must be:
+
+* React
+* Vite
+* Tailwind CSS
+* Framer Motion
+
+The final website must be:
+
+• fully responsive
+• visually premium
+• bug free
+• production ready
+
+---
+
+# CRITICAL RULES (DO NOT IGNORE)
+
+1. **Never use emojis anywhere in the UI.**
+
+Instead use **professional icons from the Lucide React library**.
+
+Install if needed:
+
+```
+npm install lucide-react
+```
+
+Example icons:
+
+Brain
+Layers
+Code
+Rocket
+Database
+Server
+Smartphone
+
+---
+
+# THEME SYSTEM (VERY IMPORTANT)
+
+Implement a proper **dark mode and light mode theme system** using Tailwind classes.
+
+Rules:
+
+• every section must support both themes
+• no invisible text in light mode
+• no dark backgrounds when light theme is active
+• avoid hardcoded colors
+
+Use classes like:
+
+```
+bg-white dark:bg-gray-950
+text-gray-900 dark:text-gray-100
+border-gray-200 dark:border-gray-800
+```
+
+Navbar must include a **theme toggle button**.
+
+---
+
+# FOLDER STRUCTURE
+
+Use this clean structure:
+
+```
+src
+  components
+  sections
+  data
+  assets
+  hooks
+  utils
+```
+
+Store portfolio data in:
+
+```
+src/data/profile.js
+src/data/projects.js
+```
+
+---
+
+# NAVBAR
+
+Create a **sticky navbar with glass blur effect**.
+
+Style:
+
+```
+backdrop-blur-xl
+bg-white/70
+dark:bg-gray-900/70
+border-b border-gray-200 dark:border-gray-800
+```
+
+Navigation links:
+
+Home
+Tech Stack
+Projects
+Experience
+Contact
+
+Features:
+
+• sticky navigation
+• smooth scrolling
+• active section highlight
+• theme toggle
+
+---
+
+# HERO SECTION
+
+Left side:
+
+Large typography.
+
+Content:
+
+Name:
+
+Khizar Nawaz
+
+Title:
+
+Senior Flutter & Android Developer
+
+Description:
+
+I build scalable mobile apps, AI-powered tools, and high-performance digital products using Flutter, Android, and modern backend technologies.
+
+Buttons:
+
+Explore Work
+Contact Me
+
+Button actions:
+
+Explore Work → scroll to Projects
+Contact Me → scroll to Contact section
+
+---
+
+# HERO METRICS
+
+Display a row of metrics:
+
+5+ Years Experience
+50+ Apps Built
+1M+ Users Reached
+15+ Clients Worldwide
+
+Style:
+
+modern stat cards with subtle hover animation.
+
+---
+
+# TECH STACK SECTION
+
+Title:
+
+Mastering the Stack
+
+Display technologies in a modern grid with icons.
+
+Technologies:
+
+Flutter
+Dart
+Android
+Kotlin
+Firebase
+Supabase
+OpenAI
+PostgreSQL
+
+Use **Lucide icons or SVG logos**.
+
+Add subtle hover animations.
+
+---
+
+# TECHNICAL ARSENAL SECTION
+
+Title:
+
+Technical Arsenal
+
+Subtitle:
+
+A curated selection of technologies I've mastered to build high-performance mobile ecosystems.
+
+Display **4 premium cards**.
+
+Each card should have:
+
+• icon
+• title
+• list of technologies
+
+Categories:
+
+Mobile Core
+
+Flutter
+Android SDK
+Kotlin
+Dart
+SwiftUI
+React Native
+
+Backend & Infrastructure
+
+Supabase
+Firebase
+Node.js
+PostgreSQL
+Redis
+Docker
+
+AI Integration
+
+OpenAI API
+LangChain
+Vector Databases
+RAG
+TensorFlow Lite
+Stable Diffusion
+
+State Management & Architecture
+
+BLoC
+Riverpod
+Clean Architecture
+MVVM
+Domain Driven Design
+Unit Testing
+
+Cards should have hover effect:
+
+```
+hover:-translate-y-1
+hover:shadow-xl
+transition-all duration-300
+```
+
+---
+
+# HOW I BUILD PRODUCTS SECTION
+
+Title:
+
+How I Build Products
+
+Subtitle:
+
+From idea to production — a structured engineering process focused on scalability and maintainability.
+
+Display **4 horizontal cards**.
+
+Each card contains:
+
+icon
+step number
+title
+description
+bullet points
+
+---
+
+Step 1
+
+Product Understanding
+
+Understanding the business problem and defining requirements before development begins.
+
+• Product analysis
+• User workflow design
+• Architecture planning
+
+---
+
+Step 2
+
+Scalable Architecture
+
+Designing a robust architecture that ensures maintainability and scalability.
+
+• Clean Architecture
+• State management strategy
+• Modular code structure
+
+---
+
+Step 3
+
+Development & Integration
+
+Building applications and integrating APIs and AI services.
+
+• Flutter development
+• API integrations
+• AI services integration
+
+---
+
+Step 4
+
+Optimization & Deployment
+
+Preparing the application for production.
+
+• Performance optimization
+• QA testing
+• App Store and Play Store deployment
+
+---
+
+# PROJECTS SECTION (IMPORTANT)
+
+This section must have **premium project cards**.
+
+Each project card must include:
+
+• screenshot placeholder
+• title
+• short description
+• tech tags
+• Live Demo button
+
+Add filter tabs:
+
+All
+AI
+Mobile
+Government
+Tools
+
+Project cards must have **hover lift animation**.
+
+---
+
+# PROJECT DATA
+
+Use the following projects.
+
+AI Art Generator & Chatbot
+Category: AI
+Live Demo:
+[https://apps.apple.com/us/app/ai-art-generator-chatbot/id6751113443](https://apps.apple.com/us/app/ai-art-generator-chatbot/id6751113443)
+
+Description:
+
+AI-powered mobile app combining conversational AI and image generation.
+
+Tech:
+
+Flutter
+Dart
+OpenAI APIs
+
+---
+
+HED KP
+Category: Government
+Live Demo:
+[https://play.google.com/store/apps/details?id=com.mis.hed](https://play.google.com/store/apps/details?id=com.mis.hed)
+
+Description:
+
+Official application for the Higher Education Department of Khyber Pakhtunkhwa.
+
+Tech:
+
+Flutter
+REST APIs
+Government MIS
+
+---
+
+Meeting Notes – AI Notepad
+Category: AI
+Live Demo:
+[https://play.google.com/store/apps/details?id=com.easynotes.ai.meeting.notegenerator](https://play.google.com/store/apps/details?id=com.easynotes.ai.meeting.notegenerator)
+
+Description:
+
+AI assistant that converts spoken meetings into notes.
+
+Tech:
+
+Flutter
+Speech-to-Text
+AI Summarization
+
+---
+
+AI Chat & Language Translator
+Category: AI
+Live Demo:
+[https://play.google.com/store/apps/details?id=all.language.traslate.languagetraslator](https://play.google.com/store/apps/details?id=all.language.traslate.languagetraslator)
+
+Description:
+
+AI communication tool with multilingual translation.
+
+Tech:
+
+Flutter
+NLP APIs
+Translation APIs
+
+---
+
+Mansooba-e-Amal
+Category: Government
+Live Demo:
+[https://play.google.com/store/apps/details?id=com.engagement.citizenportal](https://play.google.com/store/apps/details?id=com.engagement.citizenportal)
+
+Description:
+
+Citizen engagement platform for government programs.
+
+Tech:
+
+Flutter
+Government APIs
+
+---
+
+All Video Downloader HD
+Category: Mobile
+Live Demo:
+[https://play.google.com/store/apps/details?id=com.storysaver.hdvideodownloader.all.video.downloader](https://play.google.com/store/apps/details?id=com.storysaver.hdvideodownloader.all.video.downloader)
+
+Description:
+
+Utility app for downloading and managing videos.
+
+Tech:
+
+Flutter
+Android Media APIs
+
+---
+
+AI Study Helper – Math Solver
+Category: AI
+Live Demo:
+[https://play.google.com/store/apps/details?id=com.photo.math.solver.homework.helper](https://play.google.com/store/apps/details?id=com.photo.math.solver.homework.helper)
+
+Description:
+
+AI study assistant that solves math problems using OCR.
+
+Tech:
+
+Flutter
+OCR
+AI Problem Solving
+
+---
+
+Team Tracking
+Category: Mobile
+Live Demo:
+[https://play.google.com/store/apps/details?id=business.ecorp.teamtracking](https://play.google.com/store/apps/details?id=business.ecorp.teamtracking)
+
+Description:
+
+Enterprise workforce tracking platform with GPS monitoring.
+
+Tech:
+
+Flutter
+Google Maps SDK
+Realtime Location
+
+---
+
+Office Attendance System
+Category: SaaS
+
+Description:
+
+Cross-platform attendance system with geolocation check-ins.
+
+Tech:
+
+Flutter
+Flutter Web
+Supabase
+
+---
+
+# EXPERIENCE SECTION
+
+Title:
+
+Career Timeline
+
+Entry 1
+
+Freelance Flutter & Android Developer
+Remote
+Feb 2023 — Present
+
+Description:
+
+Deliver full-cycle mobile applications from concept to deployment.
+
+---
+
+Entry 2
+
+Mobile App Developer (Flutter & Android)
+The Sots
+
+Location:
+
+Faisalabad, Pakistan
+
+Sep 2020 — Present
+
+Description:
+
+Develop scalable mobile apps using Flutter, Kotlin, and Java.
+
+---
+
+# CONTACT SECTION
+
+Title:
+
+Let's Build Something Great
+
+Subtitle:
+
+Have a project in mind? Send me a message and I will respond within 24 hours.
+
+Contact cards:
+
+Email
+Phone
+LinkedIn
+Location
+
+Location:
+
+Pakistan
+
+Contact form fields:
+
+Name
+Email
+Subject
+Message
+
+Integrate **EmailJS** so the form sends emails to:
+
+[khizarnawaz393@gmail.com](mailto:khizarnawaz393@gmail.com)
+
+Show success or error message.
+
+---
+
+# FOOTER
+
+Left side:
+
+Khizar Nawaz
+Senior Flutter & Android Developer
+
+Right side links:
+
+Home
+Tech Stack
+Projects
+Experience
+Contact
+
+Bottom text:
+
+© 2026 Khizar Nawaz
+
+Include **Back to Top button**.
+
+---
+
+# ANIMATIONS
+
+Use **Framer Motion** for:
+
+Hero entrance
+Section fade-in
+Card hover animations
+Timeline reveal
+Project hover lift
+
+Animations must be **smooth and subtle**.
+
+---
+
+# FINAL RESULT
+
+The website must be:
+
+• premium looking
+• fully responsive
+• professional (no emojis)
+• smooth animations
+• bug free
+• production ready
+
+---
