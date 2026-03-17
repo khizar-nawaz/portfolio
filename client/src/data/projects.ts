@@ -17,7 +17,7 @@ export const projects: Project[] = [
     category: "AI",
     description: "A comprehensive AI application allowing users to generate stunning art and converse with an intelligent chatbot.",
     tech: ["Flutter", "OpenAI API", "Image Gen API"],
-    liveDemo: "https://play.google.com/store/apps/details?id=com.ai.artgenerator.chatbot",
+    liveDemo: "https://apps.apple.com/us/app/ai-art-generator-chatbot/id6751113443",
     // tech abstract background
     image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80&fit=crop"
   },
@@ -27,17 +27,17 @@ export const projects: Project[] = [
     category: "Government",
     description: "Official Higher Education Department app for Khyber Pakhtunkhwa, streamlining administrative and student processes.",
     tech: ["Flutter", "Gov APIs", "Secure Auth"],
-    liveDemo: "https://play.google.com/store/apps/details?id=pk.gov.kp.hed",
+    liveDemo: "https://play.google.com/store/apps/details?id=com.mis.hed",
     // architecture/building abstract
-    image: "https://images.unsplash.com/photo-1541888048227-0cd81c2f16d7?w=800&q=80&fit=crop"
+    image: "https://images.unsplash.com/photo-1562774053-701939374585?w=800&q=80&fit=crop"
   },
   {
     id: "meeting-notes",
-    title: "Meeting Notes - Audio to Text",
+    title: "Meeting Notes – AI Notepad",
     category: "Tools",
     description: "Productivity utility that converts spoken meetings into summarized, structured text using advanced NLP.",
     tech: ["Flutter", "Speech-to-Text", "AI Summarization"],
-    liveDemo: "https://play.google.com/store/apps/details?id=com.voice.totext.meetingnotes",
+    liveDemo: "https://play.google.com/store/apps/details?id=com.easynotes.ai.meeting.notegenerator",
     // meeting/typing
     image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80&fit=crop"
   },

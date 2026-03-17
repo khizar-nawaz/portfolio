@@ -1,0 +1,119 @@
+Fix two specific issues in the portfolio project without modifying layout, styling, or any working components.
+
+---
+
+# ISSUE 1 — WRONG PROJECT LINKS
+
+Problem:
+
+The first three projects are opening incorrect Play Store links instead of the exact URLs defined.
+
+Fix:
+
+1. Go to:
+   `src/data/projects.js`
+
+2. For the following projects, ensure they have a field named `liveDemo` with EXACT URLs:
+
+* AI Art Generator & Chatbot
+  [https://apps.apple.com/us/app/ai-art-generator-chatbot/id6751113443](https://apps.apple.com/us/app/ai-art-generator-chatbot/id6751113443)
+
+* HED KP
+  [https://play.google.com/store/apps/details?id=com.mis.hed](https://play.google.com/store/apps/details?id=com.mis.hed)
+
+* Meeting Notes – AI Notepad
+  [https://play.google.com/store/apps/details?id=com.easynotes.ai.meeting.notegenerator](https://play.google.com/store/apps/details?id=com.easynotes.ai.meeting.notegenerator)
+
+3. Now go to the Project Card component (e.g. `ProjectCard.jsx`)
+
+4. Find the "Live Demo" button.
+
+5. Replace any dynamic or generated link logic with:
+
+```jsx
+<a
+  href={project.liveDemo}
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  Live Demo
+</a>
+```
+
+6. Remove any code that generates Play Store links dynamically, such as:
+
+```js
+https://play.google.com/store/apps/details?id=${project.id}
+```
+
+or any slug-based URL creation.
+
+---
+
+# ISSUE 2 — HED KP IMAGE NOT SHOWING
+
+Fix only the HED KP project image.
+
+Steps:
+
+1. Check if the HED KP project has an `image` field.
+
+2. If missing, add one.
+
+3. Use one of the following approaches:
+
+Option A (preferred):
+
+* Add image file:
+  `src/assets/projects/hed-kp.png`
+* Import it in `projects.js`:
+
+```js
+import hedkp from "../assets/projects/hed-kp.png";
+```
+
+* Assign:
+
+```js
+image: hedkp
+```
+
+Option B (fallback):
+
+* Use a valid external image URL
+
+4. Ensure the ProjectCard component correctly renders:
+
+```jsx
+<img src={project.image} alt={project.title} />
+```
+
+5. Fix any incorrect file path or casing issues.
+
+---
+
+# STRICT RULES
+
+* Do NOT modify any other project
+* Do NOT redesign UI
+* Do NOT change styles
+* Do NOT regenerate components
+* Only fix links and HED KP image
+* Only edit minimal required lines
+
+---
+
+# GOAL
+
+After changes:
+
+* All 3 projects open correct links
+* iOS app opens App Store (not Play Store)
+* HED KP opens correct Play Store page
+* Meeting Notes opens correct Play Store page
+* HED KP image displays correctly
+* No other UI or logic is affected
+
+---
+
+
