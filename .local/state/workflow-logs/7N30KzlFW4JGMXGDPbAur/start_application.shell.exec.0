@@ -1,0 +1,30 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K9:31:38 AM [express] serving on port 5000
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:42:12 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/sections/Projects.tsx[22m
+9:51:00 AM [express] POST /api/contact 201 in 593ms :: {"id":1,"name":"tara","email":"tara@gmail.com","subject":"flutter project discussion","message":"Hi tara this side!","createdAt":"2026-03-17T09:50:59.973Z"}
